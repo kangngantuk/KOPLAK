@@ -1,0 +1,6 @@
+INFO UPDATE 11 OKTOBER 2025
+
+- etag not modified
+- lru cache
+- etag not modified robots.txt, sitemap
+- penambahan feed.xml
